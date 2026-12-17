@@ -326,7 +326,7 @@ class CustomInstall(install):
 
 setup(
     name='spm',
-    version='0.1.2',
+    version='0.1.3',
     description='DANC version of SPM compiled as a python library',
     author='DANC lab',
     author_email='james.bonaiuto@isc.cnrs.fr',
